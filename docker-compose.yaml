@@ -1,0 +1,6 @@
+name: de-residency
+
+include:
+  - path: ./services/auth/docker/docker-compose.yaml
+  - path: ./services/applicants/docker/docker-compose.yaml
+  - path: ./frontend/docker/docker-compose.yaml

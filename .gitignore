@@ -1,0 +1,17 @@
+# Independent application repositories
+/frontend/
+/services/auth/
+/services/applicants/
+/services/users/
+
+# IDE
+.idea/
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
