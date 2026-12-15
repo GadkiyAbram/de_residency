@@ -1,0 +1,24 @@
+{
+    "folders": [
+        {
+            "name": "Auth Service (Java)",
+            "path": "services/auth"
+        },
+        {
+            "name": "Applicants Service (C++)",
+            "path": "services/applicants"
+        },
+        {
+            "name": "Users Service (Python)",
+            "path": "services/users"
+        },
+        {
+            "name": "Frontend (React)",
+            "path": "frontend"
+        }
+    ],
+    "settings": {
+        "java.import.gradle.enabled": true,
+        "java.configuration.updateBuildConfiguration": "automatic"
+    }
+}
